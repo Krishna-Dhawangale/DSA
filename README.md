@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Krishna-Dhawangale/DSA/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/Krishna-Dhawangale/DSA/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/Krishna-Dhawangale/DSA/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/Krishna-Dhawangale/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Krishna-Dhawangale/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0733-flood-fill](https://github.com/Krishna-Dhawangale/DSA/tree/master/0733-flood-fill) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Krishna-Dhawangale/DSA/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Krishna-Dhawangale/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0542-01-matrix](https://github.com/Krishna-Dhawangale/DSA/tree/master/0542-01-matrix) |
 | [0877-stone-game](https://github.com/Krishna-Dhawangale/DSA/tree/master/0877-stone-game) |
 ## Stack
 |  |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/Krishna-Dhawangale/DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Krishna-Dhawangale/DSA/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Krishna-Dhawangale/DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Krishna-Dhawangale/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Krishna-Dhawangale/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Krishna-Dhawangale/DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Krishna-Dhawangale/DSA/tree/master/0994-rotting-oranges) |
@@ -299,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Krishna-Dhawangale/DSA/tree/master/0048-rotate-image) |
 | [0200-number-of-islands](https://github.com/Krishna-Dhawangale/DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Krishna-Dhawangale/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Krishna-Dhawangale/DSA/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/Krishna-Dhawangale/DSA/tree/master/0766-toeplitz-matrix) |
 | [0867-transpose-matrix](https://github.com/Krishna-Dhawangale/DSA/tree/master/0867-transpose-matrix) |
