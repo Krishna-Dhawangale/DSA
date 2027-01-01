@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Krishna-Dhawangale/DSA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Krishna-Dhawangale/DSA/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Krishna-Dhawangale/DSA/tree/master/0179-largest-number) |
+| [0229-majority-element-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/Krishna-Dhawangale/DSA/tree/master/0389-find-the-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Krishna-Dhawangale/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Krishna-Dhawangale/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Krishna-Dhawangale/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Krishna-Dhawangale/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0229-majority-element-ii) |
 | [0290-word-pattern](https://github.com/Krishna-Dhawangale/DSA/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Krishna-Dhawangale/DSA/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/Krishna-Dhawangale/DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Krishna-Dhawangale/DSA/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Krishna-Dhawangale/DSA/tree/master/0179-largest-number) |
 | [0200-number-of-islands](https://github.com/Krishna-Dhawangale/DSA/tree/master/0200-number-of-islands) |
+| [0229-majority-element-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Krishna-Dhawangale/DSA/tree/master/0239-sliding-window-maximum) |
 | [0485-max-consecutive-ones](https://github.com/Krishna-Dhawangale/DSA/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0503-next-greater-element-ii) |
@@ -381,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Krishna-Dhawangale/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0229-majority-element-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/Krishna-Dhawangale/DSA/tree/master/1189-maximum-number-of-balloons) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Krishna-Dhawangale/DSA/tree/master/2206-divide-array-into-equal-pairs) |
 ## Recursion
@@ -469,4 +473,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Krishna-Dhawangale/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Krishna-Dhawangale/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
